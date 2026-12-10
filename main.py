@@ -1,14 +1,15 @@
+from fighter import Fighter
+
 def main():
 
-    fighters = [
-        ("luffy", 9),
-        ("spongebob", 3)
-    ]
+    fighter_one = Fighter("luffy", 9)
+    fighter_two = Fighter("spongebob", 4)
 
-    fight(fighters[0], fighters[1])
+    fight(fighter_one, fighter_two)
 
-def fight(f1: tuple, f2: tuple) -> None:
-    print(f"{f1[0]} fights {f2[0]}")
+
+def fight(f1: "Fighter", f2: "Fighter") -> None:
+    print(f"{f1.name} fights {f2.name}")
 
 
 if __name__ == "__main__":
