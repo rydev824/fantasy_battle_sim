@@ -1,1 +1,1 @@
-PAUSE_TIME: float = 1.5
+PAUSE_TIME: float = 1.25
