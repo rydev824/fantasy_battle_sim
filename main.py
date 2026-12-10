@@ -11,8 +11,10 @@ def main():
 
     intro()
 
-    fighter_one = random.choice(fighters)
-    fighter_two = random.choice(fighters)
+    fighter_one = fighters[int(input("Choose the first fighter: "))]
+    fighter_two = fighters[int(input("Choose the second fighter: "))]
+
+    print("\n" * 2)
 
     fight(fighter_one, fighter_two)
 
@@ -70,7 +72,7 @@ def intro() -> None:
     print(logo)
     print("##########" * 15)
     print("\n" * 2)
-    time.sleep(PAUSE_TIME)
+    print("Choose a number between 0 and 99 for each fighter")
 
 
 if __name__ == "__main__":
