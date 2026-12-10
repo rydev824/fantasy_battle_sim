@@ -3,11 +3,11 @@ import random
 
 from constants import PAUSE_TIME
 from fighter import Fighter
+from data import fighters
 
 
 def main():
 
-    fighters = [Fighter("luffy", 9), Fighter("spongebob", 4)]
     fighter_one = random.choice(fighters)
     fighter_two = random.choice(fighters)
 
@@ -53,7 +53,7 @@ def pause() -> None:
     time.sleep(PAUSE_TIME)
 
 def line() -> None:
-    print("------------------------------")
+    print("-----------------------------------")
 
 
 if __name__ == "__main__":
